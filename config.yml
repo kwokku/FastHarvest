@@ -1,0 +1,32 @@
+# FastHarvest Configuration
+# Ho tro: Bukkit, Spigot, Paper, Purpur (1.20.x - 1.21.x - 26.1.x - 26.2 - 26.3)
+
+tree:
+  enabled: true
+  # So luong block go toi da moi lan chat (du cho ca cay 2x2 cao lon)
+  max-logs: 192
+  # Chi chat nhanh khi co la cay tu nhien gan do (tranh pha nham nha go)
+  require-leaves: true
+  # La cay tu rung nhanh sau khi chat
+  fast-leaf-decay: true
+  leaf-radius: 4
+  leaves-per-tick: 6
+
+ore:
+  enabled: true
+  # So luong block quang toi da moi lan dao
+  max-ores: 64
+  # Quet chung ca quang thuong va quang da sau (vd: IRON_ORE + DEEPSLATE_IRON_ORE)
+  group-deepslate: true
+
+general:
+  # Dat true de dung chat/dao khi cong cu chi con 1 do ben (tranh vo do)
+  prevent-tool-break: false
+
+messages:
+  usage: "&eDung: &f/fh toggle &7| &f/fh reload"
+  player-only: "&cLenh nay chi danh cho nguoi choi."
+  no-permission: "&cBan khong co quyen dung lenh nay."
+  enabled: "&a[FastHarvest] &fDa &aBAT &fche do chat cay & dao quang nhanh."
+  disabled: "&c[FastHarvest] &fDa &cTAT &fche do chat cay & dao quang nhanh."
+  reloaded: "&a[FastHarvest] &fDa tai lai file cau hinh!"

@@ -1,0 +1,32 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.fastharvest'
+version = '1.0.0'
+
+repositories {
+    mavenCentral()
+    maven { url = 'https://hub.spigotmc.org/nexus/content/repositories/snapshots/' }
+    maven { url = 'https://oss.sonatype.org/content/repositories/snapshots/' }
+}
+
+dependencies {
+    // Spigot API 1.20.1 giup tuong thich tu 1.20.x -> 26.3 tren Bukkit, Spigot, Paper, Purpur
+    compileOnly 'org.spigotmc:spigot-api:1.20.1-R0.1-SNAPSHOT'
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 17
+}
+
+jar {
+    archiveFileName = "${project.name}-${project.version}.jar"
+}

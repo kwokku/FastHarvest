@@ -1,0 +1,20 @@
+name: FastHarvest
+version: '1.0.0'
+main: com.fastharvest.FastHarvestPlugin
+api-version: '1.20'
+author: kwokkustudio
+description: Chat cay va dao quang nhanh khi ngoi, la rung nhanh, do tu roi vao tui.
+
+commands:
+  fh:
+    description: Bat/tat hoac tai lai FastHarvest
+    usage: /fh <toggle|reload>
+    aliases: [fastharvest]
+
+permissions:
+  fastharvest.use:
+    description: Cho phep su dung chat cay va dao quang nhanh
+    default: true
+  fastharvest.admin:
+    description: Cho phep dung lenh /fh reload
+    default: op
